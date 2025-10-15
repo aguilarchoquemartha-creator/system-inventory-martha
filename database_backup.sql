@@ -1,0 +1,2 @@
+-- Coloca aquí tu export de la base de datos
+-- Este archivo será subido a GitHub como respaldo
